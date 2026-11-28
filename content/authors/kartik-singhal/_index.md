@@ -54,7 +54,7 @@ social:
   link: https://github.com/k4rtik
 - icon: link
   icon_pack: fas
-  link: https://ks.cs.uchicago.edu/
+  link: https://k4rtik.github.io/
 # - icon: envelope
 #   icon_pack: fas
 #   link: 'mailto:ks@cs.uchicago.edu'
@@ -77,4 +77,4 @@ user_groups:
 
 ---
 
-I am interested in the design and verification of programming languages for realistic quantum computing. See my [homepage](https://ks.cs.uchicago.edu/) for more information.
+I am interested in the design and verification of programming languages for realistic quantum computing. See my [homepage](https://k4rtik.github.io/) for more information.
