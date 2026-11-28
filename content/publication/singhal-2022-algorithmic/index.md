@@ -55,5 +55,5 @@ abstract: Q# is a standalone domain-specific programming language from Microsoft
 publication: '19th International Conference on Quantum Physics and Logic 2022'
 links:
 - name: URL
-  url: https://ks.cs.uchicago.edu/publication/q-algol/
+  url: https://k4rtik.github.io/publication/q-algol/
 ---
